@@ -6,7 +6,7 @@
   "category": "Other",
   "type": "Other",
   "repository": "https://visaphotos.fly.dev/api-docs/",
-  "license": "Proprietary hosted service; no public terms page found",
+  "license": "Proprietary hosted service; see https://visaphotos.fly.dev/terms/ for terms of service",
   "open_source": false,
   "version": "hosted",
   "distribution": {
@@ -26,12 +26,12 @@
   ],
   "manual_setup": [],
   "notes": [
-    "Photos are uploaded to the hosted /api/photo/process endpoint. The app says they are processed on its server and not stored, but no accessible privacy policy or public retention schedule was found.",
+    "Photos are uploaded to the hosted /api/photo/process endpoint and processed on the service backend. See https://visaphotos.fly.dev/privacy-policy/ for data retention details (uploaded photos deleted within 24 hours).",
     "Compliance checks and watermarked downloads are free; a one-time $3.99 unlock removes watermarks on the device. No public usage limit is documented.",
     "The public rules API returned 114 rules over 112 distinct country/region labels, including Schengen Area. Every rule had a null verification date, and 113 pointed to an unavailable source repository, so users must confirm current official requirements.",
     "The service is proprietary. The public XinwuC/visaphotos-web frontend snapshot is unlicensed and does not include the backend.",
     "The app loads GoatCounter analytics and posts usage funnel events such as uploads, processing, downloads and checkout actions to /api/funnel/event.",
-    "Some official photo rules prohibit AI or software alteration, and public pages differ on the unlock price and payment rail; users must confirm current consulate requirements, price and checkout details."
+    "Compliance checks are free. A one-time $3.99 unlock removes watermarks. Payment is processed via Stripe checkout at https://visaphotos.fly.dev. Users should always confirm current consulate requirements before submitting applications."
   ],
   "documentation": "https://visaphotos.fly.dev/api-docs/",
   "contents": {
