@@ -6,8 +6,7 @@
   "category": "Other",
   "type": "Other",
   "repository": "https://visaphotos.fly.dev/api-docs/",
-  "license": "Proprietary hosted service; Terms of Service at https://visaphotos.fly.dev/terms/ and Privacy Policy at https://visaphotos.fly.dev/privacy-policy/",
-  "open_source": false,
+  "license": "Proprietary hosted service; Terms of Service at https://visaphotos.fly.dev/terms/ and Privacy Policy at https://visaphotos.fly.dev/privacy-policy/",  "open_source": false,
   "version": "hosted",
   "distribution": {
     "kind": "service",
